@@ -13,8 +13,6 @@ import toast, { Toaster } from "react-hot-toast";
 
 type ModuleWithDefault<T> = { default: T };
 
-// У змінну отримуємо значення з властивості default.
-// За допомогою as додаємо всю оригінальну типізацію ReactPaginateProps.
 const ReactPaginate = (
   ReactPaginateModule as unknown as ModuleWithDefault<
     ComponentType<ReactPaginateProps>
